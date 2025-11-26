@@ -1,0 +1,145 @@
+#include<iostream>
+//#include<vector>
+#include<list>
+#include<set>
+#include<algorithm>
+#include<memory>
+using namespace std;
+void insertvalues(list<shared_ptr<string>>&v1,int n);
+void printvalues(list<shared_ptr<string>>&v1);
+void reversevalues(list<shared_ptr<string>>&v1);
+void sortvalues(list<shared_ptr<string>>&v1);
+void setvalues(list<shared_ptr<string>>&v1);
+void findvalue(list<shared_ptr<string>>&v1);
+int main()
+{
+    list<shared_ptr<string>>v1;
+    int n=5;
+    int x=0;
+   
+    while(1)
+    {
+        cout<<"1.insert 2.delete 3.reverse 4.sort 5.set 6.print 7.find 8.exit ";
+        cout<<"enter the choice: ";
+        cin>>x;
+        switch(x)
+        {
+            case 1:
+            {
+                insertvalues(v1,n);
+                v1.push_front(make_shared<string>("ankitha"));
+                //cout<<endl;
+                break;
+            }
+            case 2:
+            {
+                cout<<"deque after deletion is: ";
+                v1.pop_front();
+                printvalues(v1);
+                break;
+            }
+            case 3:
+            {
+                cout<<"reversed vector values are : ";
+                reversevalues(v1);
+                printvalues(v1);
+                cout<<endl;
+                break;
+            }
+            case 4:
+            {
+                cout<<"sorted vector values are : ";
+                sortvalues(v1);
+                printvalues(v1);
+                cout<<endl;
+                break;
+            }
+            case 5:
+            {
+                cout<<"set vector values are : ";
+                setvalues(v1);
+                printvalues(v1);
+                cout<<endl;
+                break;
+            }
+            case 6:
+            {
+                cout<<"original vector values are : ";
+                printvalues(v1);
+                cout<<endl;
+                break;
+            }
+            case 7:
+            {
+                findvalue(v1);
+                break;
+            }
+            case 8:
+            {
+                exit(0);
+            }
+        }
+    }
+    return 0;
+}
+
+void insertvalues(list<shared_ptr<string>>&v1,int n)
+{
+    string x;
+     
+    for(int i=0;i<5;i++)
+    {
+        cin>>x;
+        v1.push_back(make_shared<string>(x));
+    }
+   
+}
+void printvalues(list<shared_ptr<string>>&v1)
+{
+    for (auto &it:v1)
+    {
+        cout<<*it<<" ";
+
+    }
+ 
+}
+void reversevalues(list<shared_ptr<string>>&v1)
+{
+    v1.reverse();
+}
+void sortvalues(list<shared_ptr<string>>& v1)
+{
+    v1.sort([](const shared_ptr<string>& a, const shared_ptr<string>& b)
+    {
+        return *a < *b;
+    });
+}
+
+void setvalues(list<shared_ptr<string>>&v1)
+{
+    set<string> s;
+    for(auto &p : v1)
+        s.insert(*p);
+
+    v1.clear();
+    for(auto &val : s)
+        v1.push_back(make_shared<string>(val));
+}
+void findvalue(list<shared_ptr<string>>&v1)
+{
+    string x;
+    int c=0;
+    cout<<"enter the element to search: ";
+    cin>>x;
+    //auto &it=find(v1.begin(),v1.end(),x);
+    for(auto &it:v1)
+    {
+    if(*it == x)
+    {
+        cout<<"value found at index number: "<<c<<endl;
+
+    }
+    c++;
+}
+
+}

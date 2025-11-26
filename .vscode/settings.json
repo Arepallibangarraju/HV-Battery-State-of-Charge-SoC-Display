@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "vector": "cpp",
+        "xstring": "cpp",
+        "iostream": "cpp",
+        "mutex": "cpp",
+        "deque": "cpp",
+        "memory": "cpp",
+        "algorithm": "cpp",
+        "list": "cpp",
+        "map": "cpp",
+        "xtree": "cpp",
+        "ostream": "cpp"
+    }
+}

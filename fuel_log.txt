@@ -1,0 +1,12 @@
+[09:57:32] Fuel: 50.0L, TripA: 0.0km, TripB: 0.0km, Reserve: OFF
+[09:57:33] Fuel: 49.8L, TripA: 2.2km, TripB: 2.0km, Reserve: OFF
+[09:57:33] Fuel: 49.7L, TripA: 3.3km, TripB: 3.0km, Reserve: OFF
+[09:57:33] Fuel: 49.6L, TripA: 4.4km, TripB: 4.0km, Reserve: OFF
+[09:57:34] Fuel: 49.5L, TripA: 5.5km, TripB: 5.0km, Reserve: OFF
+[09:57:34] Fuel: 49.4L, TripA: 6.6km, TripB: 6.0km, Reserve: OFF
+[09:57:34] Fuel: 49.3L, TripA: 7.7km, TripB: 7.0km, Reserve: OFF
+[09:57:35] Fuel: 49.3L, TripA: 7.7km, TripB: 7.0km, Reserve: OFF
+[09:57:35] Fuel: 49.2L, TripA: 8.8km, TripB: 8.0km, Reserve: OFF
+[09:57:35] Fuel: 49.1L, TripA: 9.9km, TripB: 9.0km, Reserve: OFF
+[09:57:36] Fuel: 48.9L, TripA: 12.1km, TripB: 11.0km, Reserve: OFF
+[09:57:36] Fuel: 48.9L, TripA: 12.1km, TripB: 11.0km, Reserve: OFF

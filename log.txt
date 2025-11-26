@@ -1,0 +1,108 @@
+ 
+📌 4. FuelSystemManager.hpp
+#ifndef FUEL_SYSTEM_MANAGER_HPP
+#define FUEL_SYSTEM_MANAGER_HPP
+ 
+#include <map>
+#include <string>
+#include <thread>
+#include <mutex>
+#include <fstream>
+#include <atomic>
+#include "FuelSystemData.hpp"
+#include "RefillModule.hpp"
+ 
+class FuelSystemManager {
+public:
+    FuelSystemData fsd;
+    std::ofstream logFile;
+ 
+    std::mutex dataMutex;
+    std::atomic<bool> active{true};
+ 
+    void startFuelThread();
+    void startLoggingThread();
+    void refill(float amount);
+    void stop();
+};
+ 
+#endif
+ 
+📌 5. FuelSystemManager.cpp
+#include "FuelSystemManager.hpp"
+#include <iostream>
+#include <chrono>
+ 
+void FuelSystemManager::startFuelThread() {
+    std::thread([this]() {
+        while (active.load()) {
+            {
+                std::lock_guard<std::mutex> lock(dataMutex);
+ 
+                // Fuel consumption
+                fsd.data["fuel_level"] -= 0.1f;
+ 
+                // Distance update
+                fsd.data["tripA"] += 1.0f;
+                fsd.data["tripB"] += 1.0f;
+ 
+                // Reserve check
+                if (fsd.data["fuel_level"] < 2.0f)
+                    fsd.data["reserve_status"] = 1.0f;
+                else
+                    fsd.data["reserve_status"] = 0.0f;
+ 
+                // Console output
+                std::cout << "[Fuel] Level: "
+                          << fsd.data["fuel_level"]
+                          << "L  | TripA: " << fsd.data["tripA"]
+                          << " km | TripB: " << fsd.data["tripB"]
+                          << " km";
+ 
+                if (fsd.data["reserve_status"] == 1.0f)
+                    std::cout << "  *** RESERVE WARNING ***";
+ 
+                std::cout << "\n";
+            }
+ 
+            std::this_thread::sleep_for(std::chrono::milliseconds(300));
+        }
+    }).detach();
+}
+ 
+void FuelSystemManager::startLoggingThread() {
+    logFile.open("fuel_log.txt");
+ 
+    std::thread([this]() {
+        while (active.load()) {
+            {
+                std::lock_guard<std::mutex> lock(dataMutex);
+                logFile << "Fuel: " << fsd.data["fuel_level"]
+                        << " TripA: " << fsd.data["tripA"]
+                        << " TripB: " << fsd.data["tripB"]
+                        << " Reserve: " << fsd.data["reserve_status"]
+                        << "\n";
+            }
+            std::this_thread::sleep_for(std::chrono::milliseconds(500));
+        }
+    }).detach();
+}
+ 
+void FuelSystemManager::refill(float amount) {
+    std::lock_guard<std::mutex> lock(dataMutex);
+ 
+    float &fuel = fsd.data["fuel_level"];
+ 
+    fuel += amount;
+    if (fuel > 50.0f) fuel = 50.0f;
+ 
+    fsd.data["tripA"] = 0.0f;  // Auto reset tripA
+ 
+    std::cout << "\n[Refill] Added " << amount << "L → New Fuel: " << fuel << "L\n";
+}
+ 
+void FuelSystemManager::stop() {
+    active.store(false);
+    if (logFile.is_open()) logFile.close();
+}
+ 

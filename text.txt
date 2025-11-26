@@ -1,0 +1,360 @@
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:02 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:02 2025
+
+fuel val 41  Time: Wed Nov 19 08:39:02 2025
+
+temp val 73  Time: Wed Nov 19 08:39:02 2025
+
+door status 1  Time: Wed Nov 19 08:39:02 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:03 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:03 2025
+
+fuel val 82  Time: Wed Nov 19 08:39:03 2025
+
+temp val 96  Time: Wed Nov 19 08:39:03 2025
+
+door status 0  Time: Wed Nov 19 08:39:03 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:04 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:04 2025
+
+fuel val 57  Time: Wed Nov 19 08:39:04 2025
+
+temp val 106  Time: Wed Nov 19 08:39:04 2025
+
+door status 0  Time: Wed Nov 19 08:39:04 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:05 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:05 2025
+
+fuel val 81  Time: Wed Nov 19 08:39:05 2025
+
+temp val 116  Time: Wed Nov 19 08:39:05 2025
+
+door status 0  Time: Wed Nov 19 08:39:05 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:06 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:06 2025
+
+fuel val 14  Time: Wed Nov 19 08:39:06 2025
+
+temp val 69  Time: Wed Nov 19 08:39:06 2025
+
+door status 0  Time: Wed Nov 19 08:39:06 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:07 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:07 2025
+
+fuel val 4  Time: Wed Nov 19 08:39:07 2025
+
+temp val 83  Time: Wed Nov 19 08:39:07 2025
+
+door status 1  Time: Wed Nov 19 08:39:07 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:08 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:08 2025
+
+fuel val 43  Time: Wed Nov 19 08:39:08 2025
+
+temp val 109  Time: Wed Nov 19 08:39:08 2025
+
+door status 1  Time: Wed Nov 19 08:39:08 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:09 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:09 2025
+
+fuel val 71  Time: Wed Nov 19 08:39:09 2025
+
+temp val 67  Time: Wed Nov 19 08:39:09 2025
+
+door status 0  Time: Wed Nov 19 08:39:09 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:10 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:10 2025
+
+fuel val 0  Time: Wed Nov 19 08:39:10 2025
+
+temp val 101  Time: Wed Nov 19 08:39:10 2025
+
+door status 1  Time: Wed Nov 19 08:39:10 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:11 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:11 2025
+
+fuel val 62  Time: Wed Nov 19 08:39:11 2025
+
+temp val 92  Time: Wed Nov 19 08:39:11 2025
+
+door status 0  Time: Wed Nov 19 08:39:11 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:12 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:12 2025
+
+fuel val 70  Time: Wed Nov 19 08:39:12 2025
+
+temp val 89  Time: Wed Nov 19 08:39:12 2025
+
+door status 0  Time: Wed Nov 19 08:39:12 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:13 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:13 2025
+
+fuel val 4  Time: Wed Nov 19 08:39:13 2025
+
+temp val 99  Time: Wed Nov 19 08:39:13 2025
+
+door status 1  Time: Wed Nov 19 08:39:13 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:14 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:14 2025
+
+fuel val 16  Time: Wed Nov 19 08:39:14 2025
+
+temp val 76  Time: Wed Nov 19 08:39:14 2025
+
+door status 0  Time: Wed Nov 19 08:39:14 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:15 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:15 2025
+
+fuel val 37  Time: Wed Nov 19 08:39:15 2025
+
+temp val 107  Time: Wed Nov 19 08:39:15 2025
+
+door status 0  Time: Wed Nov 19 08:39:15 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:16 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:16 2025
+
+fuel val 2  Time: Wed Nov 19 08:39:16 2025
+
+temp val 99  Time: Wed Nov 19 08:39:16 2025
+
+door status 1  Time: Wed Nov 19 08:39:16 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:17 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:17 2025
+
+fuel val 82  Time: Wed Nov 19 08:39:17 2025
+
+temp val 102  Time: Wed Nov 19 08:39:17 2025
+
+door status 1  Time: Wed Nov 19 08:39:17 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:18 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:18 2025
+
+fuel val 81  Time: Wed Nov 19 08:39:18 2025
+
+temp val 106  Time: Wed Nov 19 08:39:18 2025
+
+door status 0  Time: Wed Nov 19 08:39:18 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:19 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:19 2025
+
+fuel val 15  Time: Wed Nov 19 08:39:19 2025
+
+temp val 81  Time: Wed Nov 19 08:39:19 2025
+
+door status 1  Time: Wed Nov 19 08:39:19 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:20 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:20 2025
+
+fuel val 90  Time: Wed Nov 19 08:39:20 2025
+
+temp val 82  Time: Wed Nov 19 08:39:20 2025
+
+door status 1  Time: Wed Nov 19 08:39:20 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:21 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:21 2025
+
+fuel val 99  Time: Wed Nov 19 08:39:21 2025
+
+temp val 79  Time: Wed Nov 19 08:39:21 2025
+
+door status 0  Time: Wed Nov 19 08:39:21 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:22 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:22 2025
+
+fuel val 78  Time: Wed Nov 19 08:39:22 2025
+
+temp val 118  Time: Wed Nov 19 08:39:22 2025
+
+door status 1  Time: Wed Nov 19 08:39:22 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:23 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:23 2025
+
+fuel val 92  Time: Wed Nov 19 08:39:23 2025
+
+temp val 102  Time: Wed Nov 19 08:39:23 2025
+
+door status 1  Time: Wed Nov 19 08:39:23 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:24 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:24 2025
+
+fuel val 23  Time: Wed Nov 19 08:39:24 2025
+
+temp val 86  Time: Wed Nov 19 08:39:24 2025
+
+door status 1  Time: Wed Nov 19 08:39:24 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:25 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:25 2025
+
+fuel val 93  Time: Wed Nov 19 08:39:25 2025
+
+temp val 66  Time: Wed Nov 19 08:39:25 2025
+
+door status 0  Time: Wed Nov 19 08:39:25 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:26 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:26 2025
+
+fuel val 97  Time: Wed Nov 19 08:39:26 2025
+
+temp val 113  Time: Wed Nov 19 08:39:26 2025
+
+door status 1  Time: Wed Nov 19 08:39:26 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:27 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:27 2025
+
+fuel val 41  Time: Wed Nov 19 08:39:27 2025
+
+temp val 89  Time: Wed Nov 19 08:39:27 2025
+
+door status 0  Time: Wed Nov 19 08:39:27 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:28 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:28 2025
+
+fuel val 28  Time: Wed Nov 19 08:39:28 2025
+
+temp val 116  Time: Wed Nov 19 08:39:28 2025
+
+door status 0  Time: Wed Nov 19 08:39:28 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:29 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:29 2025
+
+fuel val 67  Time: Wed Nov 19 08:39:29 2025
+
+temp val 64  Time: Wed Nov 19 08:39:29 2025
+
+door status 1  Time: Wed Nov 19 08:39:29 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:30 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:30 2025
+
+fuel val 55  Time: Wed Nov 19 08:39:30 2025
+
+temp val 119  Time: Wed Nov 19 08:39:30 2025
+
+door status 0  Time: Wed Nov 19 08:39:30 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:31 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:31 2025
+
+fuel val 55  Time: Wed Nov 19 08:39:31 2025
+
+temp val 94  Time: Wed Nov 19 08:39:31 2025
+
+door status 0  Time: Wed Nov 19 08:39:31 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:32 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:32 2025
+
+fuel val 16  Time: Wed Nov 19 08:39:32 2025
+
+temp val 76  Time: Wed Nov 19 08:39:32 2025
+
+door status 1  Time: Wed Nov 19 08:39:32 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:33 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:33 2025
+
+fuel val 21  Time: Wed Nov 19 08:39:33 2025
+
+temp val 109  Time: Wed Nov 19 08:39:33 2025
+
+door status 0  Time: Wed Nov 19 08:39:33 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:34 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:34 2025
+
+fuel val 50  Time: Wed Nov 19 08:39:34 2025
+
+temp val 95  Time: Wed Nov 19 08:39:34 2025
+
+door status 0  Time: Wed Nov 19 08:39:34 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:35 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:35 2025
+
+fuel val 91  Time: Wed Nov 19 08:39:35 2025
+
+temp val 69  Time: Wed Nov 19 08:39:35 2025
+
+door status 0  Time: Wed Nov 19 08:39:35 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:36 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:36 2025
+
+fuel val 99  Time: Wed Nov 19 08:39:36 2025
+
+temp val 66  Time: Wed Nov 19 08:39:36 2025
+
+door status 0  Time: Wed Nov 19 08:39:36 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:37 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:37 2025
+
+fuel val 64  Time: Wed Nov 19 08:39:37 2025
+
+temp val 94  Time: Wed Nov 19 08:39:37 2025
+
+door status 0  Time: Wed Nov 19 08:39:37 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:38 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:38 2025
+
+fuel val 37  Time: Wed Nov 19 08:39:38 2025
+
+temp val 68  Time: Wed Nov 19 08:39:38 2025
+
+door status 1  Time: Wed Nov 19 08:39:38 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:39 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:39 2025
+
+fuel val 21  Time: Wed Nov 19 08:39:39 2025
+
+temp val 107  Time: Wed Nov 19 08:39:39 2025
+
+door status 0  Time: Wed Nov 19 08:39:39 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:40 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:40 2025
+
+fuel val 4  Time: Wed Nov 19 08:39:40 2025
+
+temp val 71  Time: Wed Nov 19 08:39:40 2025
+
+door status 1  Time: Wed Nov 19 08:39:40 2025
+Telltale: seatbelt | Duration: 250ms | Status: ON  Time: Wed Nov 19 08:39:41 2025
+
+Telltale: abs | Duration: 350ms | Status: ON  Time: Wed Nov 19 08:39:41 2025
+
+fuel val 34  Time: Wed Nov 19 08:39:41 2025
+
+temp val 106  Time: Wed Nov 19 08:39:41 2025
+
+door status 1  Time: Wed Nov 19 08:39:41 2025
